@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SehatKu – Edukasi Kesehatan untuk Semua</title>
+<meta name="claude:search" content="Situs edukasi kesehatan berbahasa Indonesia dengan penjelajah topik (gizi, olahraga, tidur, kesehatan mental, kebersihan, bebas rokok), panduan Isi Piringku, kalkulator BMI, panduan P3K, checklist pemeriksaan rutin, mitos dan fakta, tanya jawab, serta kuis. Pilihan warna tema, tampilan terang dan gelap dengan animasi detak jantung. Mirip portal promosi kesehatan atau infografis edukasi.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap">
+<style>
+:root{--h:262;--bg:hsl(var(--h) 60% 97%);--surface:#fff;--ink:hsl(var(--h) 45% 16%);--muted:hsl(var(--h) 18% 40%);--brand:hsl(var(--h) 72% 46%);--brand2:hsl(calc(var(--h) + 70) 80% 52%);--brand-ink:#fff;--mint:#9FE8D3;--pulse:#FF4D6D;--sun:#FFC94D;--line:hsl(var(--h) 40% 90%);--hero:linear-gradient(150deg,hsl(var(--h) 90% 92%),hsl(calc(var(--h) + 60) 90% 93%) 55%,hsl(calc(var(--h) + 130) 85% 93%));--r:22px;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:hsl(var(--h) 45% 9%);--surface:hsl(var(--h) 40% 14%);--ink:hsl(var(--h) 40% 94%);--muted:hsl(var(--h) 20% 72%);--brand:hsl(var(--h) 85% 68%);--brand2:hsl(calc(var(--h) + 70) 85% 66%);--brand-ink:hsl(var(--h) 50% 10%);--mint:hsl(var(--h) 40% 25%);--pulse:#FF6B8A;--line:hsl(var(--h) 35% 22%);--hero:linear-gradient(150deg,hsl(var(--h) 55% 20%),hsl(calc(var(--h) + 60) 50% 14%) 60%,hsl(var(--h) 45% 9%))}}
+:root[data-theme="dark"]{--bg:hsl(var(--h) 45% 9%);--surface:hsl(var(--h) 40% 14%);--ink:hsl(var(--h) 40% 94%);--muted:hsl(var(--h) 20% 72%);--brand:hsl(var(--h) 85% 68%);--brand2:hsl(calc(var(--h) + 70) 85% 66%);--brand-ink:hsl(var(--h) 50% 10%);--mint:hsl(var(--h) 40% 25%);--pulse:#FF6B8A;--line:hsl(var(--h) 35% 22%);--hero:linear-gradient(150deg,hsl(var(--h) 55% 20%),hsl(calc(var(--h) + 60) 50% 14%) 60%,hsl(var(--h) 45% 9%))}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 76px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.65 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--surface)}
+h1,h2,h3{font-family:"Bricolage Grotesque",Figtree,system-ui,sans-serif;line-height:1.1;margin:0;letter-spacing:-.02em}
+a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--pulse);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+h2{font-size:clamp(1.8rem,4.5vw,2.8rem);font-weight:800;max-width:18ch}
+.lead{color:var(--muted);max-width:56ch;margin:14px 0 32px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--surface);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:18px;height:62px}
+.logo{font:800 1.35rem "Bricolage Grotesque",sans-serif;text-decoration:none;display:flex;align-items:center;gap:8px}
+.logo i{width:12px;height:12px;border-radius:50%;background:var(--pulse);animation:beat 1s infinite}
+nav{margin-left:auto;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav a{padding:8px 12px;border-radius:99px;text-decoration:none;font-weight:500;font-size:.95rem;white-space:nowrap}
+nav a:hover{background:var(--bg)}
+#theme{border:1px solid var(--line);background:var(--bg);border-radius:99px;width:40px;height:40px;flex:none}
+@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.5)}30%{transform:scale(1)}45%{transform:scale(1.3)}}
+.hero{background:var(--hero);padding:56px 0 72px;position:relative;overflow:hidden}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+h1{font-size:clamp(2.4rem,7vw,4.4rem);font-weight:800}
+.hero p{font-size:1.15rem;color:var(--muted);max-width:46ch;margin:20px 0 28px}
+.btn{display:inline-block;padding:14px 24px;border-radius:99px;background:linear-gradient(135deg,var(--brand),var(--brand2));color:var(--brand-ink);font-weight:600;text-decoration:none;border:0;transition:transform .2s,box-shadow .2s}.btn:hover{transform:translateY(-3px) scale(1.03);box-shadow:0 10px 24px hsl(var(--h) 70% 40% / .35)}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--ink);margin-left:8px}
+.monitor{background:#06161A;border-radius:var(--r);padding:20px;color:#7CF2D4;box-shadow:0 18px 50px rgba(6,60,70,.25)}
+.monitor svg{width:100%;display:block}
+.ecg{fill:none;stroke:#7CF2D4;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:560;animation:draw 2.4s linear infinite;filter:drop-shadow(0 0 6px #7CF2D4)}
+@keyframes draw{from{stroke-dashoffset:560}to{stroke-dashoffset:-560}}
+.mon-row{display:flex;justify-content:space-between;align-items:baseline;font-size:.85rem;color:#9ED8CB}
+.bpm{font:800 3.2rem "Bricolage Grotesque",sans-serif;color:#fff}.bpm small{font-size:1rem;color:#7CF2D4}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:-36px;position:relative}
+.facts div{background:var(--surface);padding:22px;border:1px solid var(--line);margin-left:-1px}
+.facts div:first-child{border-radius:var(--r) 0 0 var(--r)}.facts div:last-child{border-radius:0 var(--r) var(--r) 0}
+.facts b{display:block;font:800 1.9rem "Bricolage Grotesque",sans-serif;color:var(--brand)}
+.facts span{color:var(--muted);font-size:.92rem;line-height:1.35;display:block}
+.explore{display:grid;grid-template-columns:260px 1fr;gap:24px}
+.tabs{display:flex;flex-direction:column;gap:6px}
+.tab{display:flex;align-items:center;gap:12px;text-align:left;padding:14px 16px;border-radius:16px;border:1px solid var(--line);background:var(--surface);font-weight:600;transition:.2s}
+.tab span{font-size:1.5rem}
+.tab[aria-selected="true"]{background:hsl(var(--t) 70% 42%);color:#fff;border-color:hsl(var(--t) 70% 42%);transform:translateX(6px)}
+.panel{background:var(--surface);border:1px solid var(--line);border-top:6px solid hsl(var(--t) 75% 50%);border-radius:var(--r);padding:32px;min-height:380px;transition:border-color .3s}
+.panel h3{font-size:2rem;margin-bottom:10px}
+.panel ul{padding:0;margin:18px 0;list-style:none;display:grid;gap:10px}
+.panel li{padding:12px 16px 12px 44px;background:var(--bg);border-radius:14px;position:relative}
+.panel li::before{content:"✓";position:absolute;left:14px;top:12px;width:22px;height:22px;border-radius:50%;background:hsl(var(--t) 70% 42%);color:#fff;font-size:.8rem;display:grid;place-items:center}
+.did{border-left:5px solid hsl(var(--t) 80% 55%);padding:6px 16px;color:var(--muted)}
+.plate-wrap{display:grid;grid-template-columns:minmax(240px,380px) 1fr;gap:48px;align-items:center}
+.plate{aspect-ratio:1;border-radius:50%;background:conic-gradient(#3FA34D 0 33.3%,#F4B63F 33.3% 66.6%,#E8584F 66.6% 83.3%,#F08A3E 83.3% 100%);border:14px solid var(--surface);box-shadow:0 0 0 2px var(--line),0 20px 50px rgba(0,0,0,.15);position:relative}
+.plate::after{content:"";position:absolute;inset:34%;border-radius:50%;background:var(--surface);opacity:.0}
+.legend{display:grid;gap:12px}
+.legend div{display:flex;gap:14px;align-items:flex-start;padding:14px 16px;background:var(--surface);border:1px solid var(--line);border-radius:16px}
+.legend i{width:20px;height:20px;border-radius:6px;flex:none;margin-top:4px}
+.legend b{display:block}.legend span{color:var(--muted);font-size:.95rem}
+.tools{display:grid;grid-template-columns:minmax(0,600px);gap:24px}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:28px}
+.box h3{font-size:1.5rem;margin-bottom:16px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label{font-size:.9rem;color:var(--muted);display:block;margin-bottom:4px}
+input[type=number]{width:100%;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit}
+.res{margin-top:20px;min-height:96px}
+.res strong{font:800 2.6rem "Bricolage Grotesque",sans-serif;margin-right:8px}
+.gauge{height:12px;border-radius:99px;margin:14px 0 6px;position:relative;background:linear-gradient(90deg,#4DA3E8 0 17.5%,#3FA34D 17.5% 39.5%,#F4B63F 39.5% 62.5%,#E8584F 62.5%)}
+.gauge i{position:absolute;top:-5px;width:6px;height:22px;border-radius:4px;background:var(--ink);transform:translateX(-3px);transition:left .5s}
+.small{font-size:.85rem;color:var(--muted)}
+.myths{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.myth{text-align:left;padding:24px;border-radius:var(--r);border:1px solid var(--line);background:var(--surface);transition:.2s}
+.myth q{font:700 1.2rem "Bricolage Grotesque",sans-serif;quotes:"“" "”";display:block}
+.myth .ans{display:none;margin-top:14px;color:var(--muted)}
+.myth[aria-expanded="true"]{border-color:var(--brand)}.myth[aria-expanded="true"] .ans{display:block}
+.myth .tag{display:inline-block;padding:2px 12px;border-radius:99px;font-weight:700;font-size:.85rem;margin-right:6px;color:#fff}
+.tag.m{background:var(--pulse);color:#fff}.tag.f{background:#2E9A57}
+.hint{font-size:.85rem;color:var(--brand);margin-top:10px;display:block}
+.myth[aria-expanded="true"] .hint{display:none}
+.quiz{background:linear-gradient(135deg,var(--brand),var(--brand2));color:var(--brand-ink);border-radius:32px;padding:clamp(24px,5vw,56px)}
+.quiz h2{max-width:none}
+.quiz .q{font:700 1.4rem "Bricolage Grotesque",sans-serif;margin:16px 0}
+.opts{display:grid;gap:10px}
+.opt{padding:14px 18px;border-radius:14px;border:2px solid currentColor;background:transparent;text-align:left;font-weight:500}
+.opt:hover:not(:disabled){background:rgba(255,255,255,.15)}
+.opt.ok{background:#2E9A57;border-color:#2E9A57;color:#fff}.opt.no{background:var(--pulse);border-color:var(--pulse);color:#fff}
+.fb{min-height:52px;margin:14px 0}
+.quiz .btn{background:var(--brand-ink);color:var(--brand)}
+footer{border-top:1px solid var(--line);padding:36px 0 48px;color:var(--muted);font-size:.92rem}
+footer p{max-width:70ch;margin:6px 0}
+@media (max-width:820px){
+.hero .wrap,.explore,.plate-wrap,.tools,.myths{grid-template-columns:1fr}
+.facts{grid-template-columns:1fr 1fr}.facts div{border-radius:0!important}
+.tabs{flex-direction:row;overflow-x:auto;padding-bottom:6px}.tab{flex:none}.tab[aria-selected="true"]{transform:none}
+.btn.alt{margin:10px 0 0}section{padding:52px 0}
+}
+nav{min-width:0}.tab,.panel{--t:var(--h)}.tab:hover{transform:translateX(4px);border-color:hsl(var(--t) 70% 50%)}
+.pal{display:flex;gap:6px;margin-left:8px}.pal button{width:22px;height:22px;border-radius:50%;border:2px solid var(--surface);box-shadow:0 0 0 1px var(--line);background:linear-gradient(135deg,hsl(var(--c) 85% 55%),hsl(calc(var(--c) + 60) 85% 60%));padding:0;transition:transform .2s}.pal button:hover{transform:scale(1.3)}.pal button[aria-pressed='true']{box-shadow:0 0 0 2px var(--ink)}
+.hero::before{content:'';position:absolute;inset:0;pointer-events:none;background:url('data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2760%27 height=%2760%27%3E%3Cpath d=%27M26 20h8v6h6v8h-6v6h-8v-6h-6v-8h6z%27 fill=%27%23888%27 fill-opacity=%27.14%27/%3E%3C/svg%3E')}
+.hero::after{content:'';position:absolute;inset:0;pointer-events:none;background:radial-gradient(420px circle at var(--mx,72%) var(--my,30%),hsl(calc(var(--h) + 150) 100% 70% / .35),transparent 60%)}
+.deco span{position:absolute;font-size:2.2rem;opacity:.65;animation:fl 7s ease-in-out infinite;translate:calc(var(--px,0px)*var(--d,1)) calc(var(--py,0px)*var(--d,1));transition:translate .25s}
+@keyframes fl{0%,100%{transform:translateY(0) rotate(-6deg)}50%{transform:translateY(-16px) rotate(8deg)}}
+h2::after{content:'';display:block;width:130px;height:20px;margin-top:12px;background:url('data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%27130%27 height=%2720%27%3E%3Cpath d=%27M0 10h34l6-8 9 16 7-8h74%27 fill=%27none%27 stroke=%27%23FF4D6D%27 stroke-width=%273%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E') no-repeat}
+.facts div,.legend div,.myth,.box{transition:transform .25s,box-shadow .25s}.facts div:hover,.box:hover{transform:translateY(-4px);box-shadow:0 14px 30px hsl(var(--h) 60% 40% / .18)}.legend div:hover{transform:translateX(8px)}.myth:hover{transform:translateY(-4px) rotate(-.6deg)}
+.aid{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}.faq{display:grid;gap:12px;max-width:760px}
+.aid details,.faq details{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:0 20px}.faq details{background:var(--surface)}
+.aid summary,.faq summary{cursor:pointer;padding:18px 0;font:700 1.15rem 'Bricolage Grotesque',Figtree,sans-serif;list-style:none;display:flex;gap:12px;align-items:center}summary::-webkit-details-marker{display:none}
+.aid summary::after,.faq summary::after{content:'+';margin-left:auto;color:var(--pulse);font-size:1.6rem;transition:transform .2s}details[open] summary::after{transform:rotate(45deg)}details[open]{border-color:var(--brand)}
+.aid ol{margin:0 0 12px;padding-left:20px;display:grid;gap:6px}.aid .w{background:hsl(350 90% 60% / .1);border-left:4px solid var(--pulse);padding:8px 12px;border-radius:0 10px 10px 0;font-size:.92rem;margin:0 0 18px}.faq p{margin:0 0 18px;color:var(--muted)}
+#cek{background:url('data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2760%27 height=%2760%27%3E%3Cpath d=%27M26 20h8v6h6v8h-6v6h-8v-6h-6v-8h6z%27 fill=%27%23888%27 fill-opacity=%27.1%27/%3E%3C/svg%3E')}
+.cekwrap{display:grid;grid-template-columns:200px 1fr;gap:32px;align-items:center}.ring{--p:0;width:180px;aspect-ratio:1;border-radius:50%;background:conic-gradient(var(--pulse) calc(var(--p)*1%),var(--line) 0);display:grid;place-items:center;position:relative}.ring::before{content:'';position:absolute;inset:16px;border-radius:50%;background:var(--bg)}.ring b{position:relative;font:800 2.2rem 'Bricolage Grotesque',sans-serif}
+.checks{display:grid;gap:10px}.chk{display:flex;gap:14px;align-items:center;padding:14px 18px;background:var(--surface);border:1px solid var(--line);border-radius:16px;cursor:pointer;transition:.2s}.chk input{width:22px;height:22px;accent-color:var(--pulse);flex:none}.chk:has(input:checked){border-color:var(--pulse);background:hsl(var(--h) 80% 60% / .12)}.chk:has(input:checked) span{text-decoration:line-through;opacity:.7}
+@media (max-width:820px){.aid,.cekwrap{grid-template-columns:1fr}.ring{margin:auto}.deco span:nth-child(n+5){display:none}.bar{height:auto;flex-wrap:wrap;padding:8px 20px;gap:8px 12px}nav{order:3;width:100%;margin-left:0}.pal{margin-left:auto}html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 112px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.ecg{stroke-dasharray:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="logo" href="#mulai"><i></i>SehatKu</a>
+<nav aria-label='Navigasi utama'><a href='#topik'>Topik</a><a href='#piring'>Isi Piringku</a><a href='#alat'>BMI</a><a href='#p3k'>P3K</a><a href='#cek'>Cek Rutin</a><a href='#mitos'>Mitos</a><a href='#faq'>Tanya Jawab</a><a href='#kuis'>Kuis</a></nav>
+<div class='pal' id='pal' role='group' aria-label='Pilih warna tema'><button data-h='262' style='--c:262' aria-label='Ungu' aria-pressed='true'></button><button data-h='335' style='--c:335' aria-label='Pink' aria-pressed='false'></button><button data-h='160' style='--c:160' aria-label='Hijau' aria-pressed='false'></button><button data-h='205' style='--c:205' aria-label='Biru' aria-pressed='false'></button><button data-h='28' style='--c:28' aria-label='Jingga' aria-pressed='false'></button></div>
+<button id='theme' aria-label='Ganti tema terang atau gelap'>🌓</button>
+</div></header>
+
+<main>
+<div class='hero' id='mulai'><div class='deco' aria-hidden='true'><span style='left:4%;top:10%;--d:1.2'>💊</span><span style='left:44%;top:5%;--d:-1;animation-delay:-2s'>🩺</span><span style='left:90%;top:10%;--d:1.6;animation-delay:-4s'>🍎</span><span style='left:48%;top:80%;--d:-1.4;animation-delay:-1s'>💧</span><span style='left:3%;top:74%;--d:1;animation-delay:-3s'>🧬</span><span style='left:72%;top:84%;--d:1.3;animation-delay:-5s'>❤️</span><span style='left:26%;top:86%;--d:-1.1;animation-delay:-2.5s'>🥦</span></div><div class='wrap'>
+<div>
+<h1>Tubuh sehat dimulai dari kebiasaan kecil hari ini.</h1>
+<p>Belajar kesehatan itu tidak harus rumit. Di sini ada panduan singkat, alat hitung, dan kuis yang bisa kamu coba langsung.</p>
+<a class="btn" href="#topik">Mulai belajar</a><a class="btn alt" href="#kuis">Langsung ke kuis</a>
+</div>
+<div class="monitor" role="img" aria-label="Animasi grafik detak jantung">
+<div class="mon-row"><span>Detak jantung istirahat</span><span>Normal dewasa: 60–100 bpm</span></div>
+<svg viewBox="0 0 400 120"><polyline class="ecg" points="0,70 60,70 80,70 92,40 104,100 116,14 130,86 142,70 210,70 230,70 242,40 254,100 266,14 280,86 292,70 400,70"/></svg>
+<div class="bpm"><span id="bpm">72</span> <small>bpm</small></div>
+</div>
+</div></div>
+
+<div class="wrap"><div class="facts">
+<div><b>150 menit</b><span>aktivitas fisik sedang per minggu untuk orang dewasa</span></div>
+<div><b>7–9 jam</b><span>waktu tidur yang dianjurkan untuk dewasa</span></div>
+<div><b>8 gelas</b><span>patokan umum air putih per hari</span></div>
+<div><b>20 detik</b><span>lama minimal cuci tangan dengan sabun</span></div>
+</div></div>
+
+<section id="topik"><div class="wrap">
+<h2>Pilih topik, pelajari intinya</h2>
+<p class="lead">Enam kebiasaan dasar yang paling besar pengaruhnya untuk kesehatan sehari-hari.</p>
+<div class="explore">
+<div class="tabs" role="tablist" aria-label="Topik kesehatan" id="tabs"></div>
+<div class="panel" id="panel" role="tabpanel" aria-live="polite"></div>
+</div>
+</div></section>
+
+<section id="piring" style="background:var(--surface)"><div class="wrap">
+<h2>Seperti apa piring yang seimbang?</h2>
+<p class="lead">Panduan Isi Piringku dari Kemenkes membantu kamu membagi porsi di setiap kali makan.</p>
+<div class="plate-wrap">
+<div class="plate" role="img" aria-label="Piring: sayuran sepertiga, makanan pokok sepertiga, lauk pauk seperenam, buah seperenam"></div>
+<div class="legend">
+<div><i style="background:#3FA34D"></i><p style="margin:0"><b>Sayuran (sekitar 1/3 piring)</b><span>Aneka warna: bayam, wortel, brokoli, tomat.</span></p></div>
+<div><i style="background:#F4B63F"></i><p style="margin:0"><b>Makanan pokok (sekitar 1/3 piring)</b><span>Nasi, jagung, ubi, atau kentang. Variasikan sumbernya.</span></p></div>
+<div><i style="background:#E8584F"></i><p style="margin:0"><b>Lauk pauk (sekitar 1/6 piring)</b><span>Ikan, telur, ayam, tempe, tahu, atau kacang-kacangan.</span></p></div>
+<div><i style="background:#F08A3E"></i><p style="margin:0"><b>Buah (sekitar 1/6 piring)</b><span>Pilih buah utuh dibanding jus manis.</span></p></div>
+</div></div>
+</div></section>
+
+<section id="alat"><div class="wrap">
+<h2>Cek indeks massa tubuhmu</h2>
+<p class="lead">Hitung BMI untuk gambaran awal berat badanmu. Datamu tidak dikirim ke mana pun.</p>
+<div class="tools">
+<div class="box">
+<h3>Kalkulator BMI</h3>
+<div class="row"><div><label for="bb">Berat badan (kg)</label><input id="bb" type="number" min="10" max="300" inputmode="decimal" placeholder="60"></div>
+<div><label for="tb">Tinggi badan (cm)</label><input id="tb" type="number" min="80" max="250" inputmode="decimal" placeholder="165"></div></div>
+<div class="res" id="bmi" aria-live="polite"><span class="small">Isi berat dan tinggi badan untuk melihat hasilnya.</span></div>
+<p class="small">Kategori mengikuti acuan Asia-Pasifik untuk dewasa. BMI hanya gambaran awal, bukan diagnosis. Untuk anak dan ibu hamil, tanyakan tenaga kesehatan.</p>
+</div>
+</div>
+</div></section>
+
+<section id='p3k' style='background:var(--surface)'><div class='wrap'><h2>Pertolongan pertama di rumah</h2><p class='lead'>Langkah dasar sebelum bantuan medis tiba. Dalam keadaan darurat, hubungi 112 atau ambulans 119.</p><div class='aid' id='aid'></div></div></section>
+<section id='cek'><div class='wrap'><h2>Checklist kesehatan tahun ini</h2><p class='lead'>Centang pemeriksaan yang sudah kamu lakukan. Jadwal yang tepat berbeda untuk tiap orang, jadi tanyakan ke dokter sesuai usia dan riwayatmu.</p><div class='cekwrap'><div class='ring' id='ring' role='img' aria-label='Progres checklist'><b id='rp'>0%</b></div><div class='checks' id='checks'></div></div></div></section>
+<section id="mitos" style="background:var(--surface)"><div class="wrap">
+<h2>Mitos atau fakta?</h2>
+<p class="lead">Ketuk kartu untuk melihat jawabannya.</p>
+<div class="myths" id="myths"></div>
+</div></section>
+
+<section id='faq'><div class='wrap'><h2>Pertanyaan yang sering muncul</h2><p class='lead'>Jawaban singkat untuk hal-hal yang sering ditanyakan.</p><div class='faq'><details><summary>Kapan saya harus ke dokter?</summary><p>Jika gejala tidak membaik dalam beberapa hari, makin berat, atau muncul tanda bahaya seperti sesak napas, nyeri dada, pingsan, demam tinggi berkepanjangan, atau perdarahan yang tidak berhenti. Untuk tanda bahaya, segera cari pertolongan.</p></details><details><summary>Apakah saya wajib minum suplemen vitamin?</summary><p>Jika pola makanmu seimbang, kebutuhan gizi umumnya sudah terpenuhi dari makanan. Suplemen sebaiknya sesuai kebutuhan dan saran tenaga kesehatan.</p></details><details><summary>Berapa banyak air putih yang saya butuhkan?</summary><p>Patokan umumnya sekitar 2 liter per hari, tetapi bisa berbeda menurut cuaca, aktivitas, usia, dan kondisi kesehatan. Urine berwarna kuning pucat biasanya tanda cairan cukup.</p></details><details><summary>Bagaimana mulai berolahraga setelah lama tidak bergerak?</summary><p>Mulai pelan, misalnya jalan kaki 10 menit per hari, lalu tambah bertahap setiap minggu. Jika punya penyakit kronis atau keluhan jantung, konsultasikan dulu ke dokter.</p></details></div></div></section>
+<section id='kuis'><div class="wrap">
+<div class="quiz">
+<h2>Seberapa paham kamu?</h2>
+<div id="quiz" aria-live="polite"></div>
+</div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<strong>SehatKu</strong>
+<p>Konten ini bersifat edukasi umum dan tidak menggantikan pemeriksaan, diagnosis, atau saran dari dokter atau tenaga kesehatan. Jika kamu merasa tidak sehat, segera hubungi puskesmas, klinik, atau rumah sakit terdekat.</p>
+<p>Rujukan umum: Kementerian Kesehatan RI dan Organisasi Kesehatan Dunia (WHO).</p>
+</div></footer>
+
+<script>
+const $=s=>document.querySelector(s);
+// Tema
+$("#theme").onclick=()=>{const d=document.documentElement,dark=d.dataset.theme?d.dataset.theme==="dark":matchMedia("(prefers-color-scheme:dark)").matches;d.dataset.theme=dark?"light":"dark"};
+// Detak jantung bergerak pelan
+setInterval(()=>{$("#bpm").textContent=70+Math.floor(Math.random()*5)},1800);
+
+// Topik
+const T=[
+{i:"🥗",n:"Gizi seimbang",s:"Tubuh butuh karbohidrat, protein, lemak, vitamin, dan mineral dalam porsi yang pas, bukan salah satunya saja.",t:["Isi separuh piring dengan sayur dan buah setiap makan.","Pakai pedoman Kemenkes: gula 4 sendok makan, garam 1 sendok teh, lemak 5 sendok makan per hari (maksimal).","Pilih air putih, kurangi minuman manis kemasan.","Sarapan dengan menu bergizi agar fokus belajar dan bekerja lebih terjaga."],f:"Satu botol minuman manis kemasan bisa mengandung gula yang setara dengan batas harian yang dianjurkan."},
+{i:"🏃",n:"Aktivitas fisik",s:"Bergerak rutin menjaga jantung, tulang, otot, dan suasana hati. Tidak harus ke gym, yang penting konsisten.",t:["Dewasa: 150–300 menit aktivitas sedang per minggu, misalnya jalan cepat atau bersepeda santai.","Tambahkan latihan penguatan otot minimal 2 hari per minggu.","Bagi jadi sesi pendek: 3 kali 10 menit juga dihitung.","Kurangi duduk terlalu lama, berdiri dan regangkan badan tiap 1 jam."],f:"Orang yang aktif bergerak punya risiko lebih rendah terkena penyakit jantung, diabetes tipe 2, dan beberapa jenis kanker."},
+{i:"😴",n:"Tidur cukup",s:"Saat tidur, tubuh memperbaiki sel dan otak merapikan ingatan. Kurang tidur membuatmu mudah lelah dan sulit berkonsentrasi.",t:["Dewasa butuh sekitar 7–9 jam per malam.","Tidur dan bangun di jam yang sama, termasuk akhir pekan.","Jauhkan gawai sekitar 1 jam sebelum tidur.","Hindari kafein di sore hari dan jaga kamar tetap gelap dan sejuk."],f:"Begadang tidak bisa “dibayar” sepenuhnya dengan tidur panjang di akhir pekan."},
+{i:"🧠",n:"Kesehatan mental",s:"Sehat itu juga soal pikiran dan perasaan. Wajar kalau sesekali merasa kewalahan, dan kamu tidak harus menghadapinya sendirian.",t:["Ceritakan beban ke orang yang kamu percaya.","Jaga pola tidur, makan, dan gerak, ketiganya sangat memengaruhi suasana hati.","Beri jeda dari media sosial dan berita yang membuat cemas.","Cari bantuan psikolog, puskesmas, atau layanan kesehatan jiwa bila rasa sedih atau cemas berlangsung berminggu-minggu dan mengganggu aktivitas."],f:"Meminta bantuan profesional adalah langkah yang bijak, sama seperti berobat saat badan sakit."},
+{i:"🧼",n:"Kebersihan diri",s:"Perilaku Hidup Bersih dan Sehat (PHBS) mencegah banyak penyakit menular, mulai dari diare sampai flu.",t:["Cuci tangan pakai sabun dengan air mengalir minimal 20 detik.","Cuci tangan sebelum makan, setelah dari toilet, dan setelah batuk atau bersin.","Sikat gigi 2 kali sehari, termasuk malam sebelum tidur.","Lengkapi imunisasi dan tutup mulut dengan lengan atas saat batuk."],f:"Cuci tangan pakai sabun termasuk cara paling murah dan efektif untuk mencegah penyakit menular."},
+{i:"🚭",n:"Bebas rokok",s:"Asap rokok mengandung ribuan zat kimia, puluhan di antaranya dapat menyebabkan kanker. Perokok pasif ikut terkena dampaknya.",t:["Tidak merokok melindungi paru-paru, jantung, dan pembuluh darah.","Jadikan rumah dan kendaraan area bebas asap rokok.","Berhenti jauh lebih berhasil dengan dukungan: keluarga, teman, dan konseling di fasilitas kesehatan.","Setiap hari tanpa rokok adalah kemajuan, meski sebelumnya pernah gagal."],f:"Manfaat berhenti merokok mulai terasa cepat: tekanan darah dan denyut nadi membaik, dan risiko penyakit jantung terus turun seiring waktu."}];
+const HU=[145,28,248,322,195,355];const tabs=$("#tabs"),panel=$("#panel");
+function show(k){[...tabs.children].forEach((b,j)=>b.setAttribute("aria-selected",j===k));const x=T[k];panel.style.setProperty('--t',HU[k]);
+panel.innerHTML=`<h3>${x.i} ${x.n}</h3><p style="color:var(--muted);margin:0">${x.s}</p><ul>${x.t.map(a=>`<li>${a}</li>`).join("")}</ul><div class="did"><b>Tahukah kamu?</b> ${x.f}</div>`}
+T.forEach((x,k)=>{const b=document.createElement("button");b.className='tab';b.style.setProperty('--t',HU[k]);b.role='tab';b.innerHTML=`<span>${x.i}</span>${x.n}`;b.onclick=()=>show(k);tabs.append(b)});show(0);
+
+// BMI
+function bmi(){const w=+$("#bb").value,h=+$("#tb").value/100,o=$("#bmi");
+if(!w||!h){o.innerHTML='<span class="small">Isi berat dan tinggi badan untuk melihat hasilnya.</span>';return}
+const v=w/(h*h);let c,m;
+if(v<18.5){c="Berat badan kurang";m="Perbanyak asupan bergizi dan konsultasikan bila penurunan berat terjadi tanpa sebab."}
+else if(v<23){c="Berat badan normal";m="Pertahankan pola makan seimbang dan rutin bergerak."}
+else if(v<25){c="Berat badan berlebih";m="Mulai atur porsi makan dan tambah aktivitas fisik."}
+else{c="Obesitas";m="Konsultasikan ke tenaga kesehatan untuk rencana yang aman dan sesuai kondisimu."}
+const p=Math.max(0,Math.min(100,(v-15)/20*100));
+o.innerHTML=`<strong>${v.toFixed(1)}</strong><b>${c}</b><div class="gauge"><i style="left:${p}%"></i></div><p class="small" style="margin:6px 0 0">${m}</p>`}
+$("#bb").oninput=$("#tb").oninput=bmi;
+
+
+// Mitos
+const M=[
+["Antibiotik bisa menyembuhkan flu dan batuk pilek.",0,"Flu dan pilek disebabkan virus, sedangkan antibiotik hanya melawan bakteri. Minum antibiotik tanpa resep dokter justru memicu resistensi."],
+["Cuci tangan pakai sabun membantu mencegah diare.",1,"Sabun dan air mengalir mengangkat kuman penyebab diare dari tangan sebelum sempat masuk ke mulut."],
+["Begadang bisa diganti dengan tidur panjang saat libur.",0,"Utang tidur tidak terbayar sepenuhnya. Pola tidur teratur setiap hari jauh lebih baik untuk tubuh."],
+["Berkeringat banyak berarti banyak lemak terbakar.",0,"Keringat hanya cara tubuh mendinginkan diri. Banyaknya keringat tidak menunjukkan banyaknya lemak yang terbakar."]];
+$("#myths").innerHTML=M.map(m=>`<button class="myth" aria-expanded="false"><q>${m[0]}</q><span class="hint">Ketuk untuk melihat jawabannya</span><div class="ans"><span class="tag ${m[1]?"f":"m"}">${m[1]?"Fakta":"Mitos"}</span>${m[2]}</div></button>`).join("");
+document.querySelectorAll(".myth").forEach(b=>b.onclick=()=>b.setAttribute("aria-expanded",b.getAttribute("aria-expanded")!=="true"));
+
+// Kuis
+const Q=[
+["Berapa lama minimal mencuci tangan dengan sabun?",["5 detik","20 detik","1 detik"],1,"Gosok semua bagian tangan selama sedikitnya 20 detik."],
+["Berapa jam tidur yang dianjurkan untuk orang dewasa?",["4–5 jam","7–9 jam","10–12 jam"],1,"Tidur 7–9 jam membantu tubuh dan otak pulih."],
+["Berapa menit aktivitas sedang per minggu yang dianjurkan WHO untuk dewasa (batas bawah)?",["30 menit","150 menit","600 menit"],1,"Itu sekitar 30 menit, 5 hari per minggu."],
+["Menurut Isi Piringku, bagian terbesar piring sebaiknya diisi…",["Gorengan","Sayur dan makanan pokok","Daging saja"],1,"Sayur dan makanan pokok masing-masing sekitar sepertiga piring."]];
+let qi=0,sc=0;const qz=$("#quiz");
+function ask(){if(qi>=Q.length){const msg=sc===Q.length?"Sempurna! Kamu paham dasar-dasarnya.":sc>=2?"Bagus! Tinggal sedikit lagi, coba ulangi topik di atas.":"Tidak apa-apa, baca lagi topik di atas lalu coba kembali.";
+qz.innerHTML=`<p class="q">Skormu ${sc} dari ${Q.length}. ${msg}</p><button class="btn" id="again">Ulangi kuis</button>`;$("#again").onclick=()=>{qi=0;sc=0;ask()};return}
+const q=Q[qi];qz.innerHTML=`<p class="small" style="color:inherit;opacity:.85;margin:10px 0 0">Pertanyaan ${qi+1} dari ${Q.length}</p><p class="q">${q[0]}</p><div class="opts">${q[1].map((o,j)=>`<button class="opt" data-j="${j}">${o}</button>`).join("")}</div><p class="fb" id="fb"></p><div id="nx"></div>`;
+qz.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{const j=+b.dataset.j;qz.querySelectorAll(".opt").forEach(x=>x.disabled=true);
+qz.querySelectorAll(".opt")[q[2]].classList.add("ok");if(j===q[2])sc++;else b.classList.add("no");
+$("#fb").textContent=(j===q[2]?"Benar! ":"Belum tepat. ")+q[3];
+$("#nx").innerHTML=`<button class="btn" id="nb">${qi===Q.length-1?"Lihat skor":"Pertanyaan berikutnya"}</button>`;$("#nb").onclick=()=>{qi++;ask()}})}
+// Palet warna
+const pb=document.querySelectorAll('#pal button');pb.forEach(b=>b.onclick=()=>{document.documentElement.style.setProperty('--h',b.dataset.h);pb.forEach(x=>x.setAttribute('aria-pressed',x===b))});
+// Hero interaktif
+const hero=$('.hero');hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top,s=hero.style;s.setProperty('--mx',x+'px');s.setProperty('--my',y+'px');s.setProperty('--px',(x/r.width-.5)*30+'px');s.setProperty('--py',(y/r.height-.5)*30+'px')});
+// P3K
+const A=[['🩹','Luka lecet atau berdarah',['Cuci tangan, lalu tekan luka dengan kain bersih sekitar 10 menit sampai darah berhenti.','Bilas luka dengan air mengalir dan bersihkan kotoran di sekitarnya.','Tutup dengan perban atau plester bersih, ganti setiap hari.'],'Ke dokter jika luka dalam, sangat kotor, atau darah tidak berhenti.'],['👃','Mimisan',['Duduk tegak dan condongkan kepala sedikit ke depan, jangan mendongak.','Pencet bagian lunak hidung sekitar 10 menit sambil bernapas lewat mulut.','Ulangi jika belum berhenti.'],'Ke dokter jika berlangsung lebih dari 20 menit atau terjadi setelah benturan keras di kepala.'],['🔥','Luka bakar ringan',['Alirkan air mengalir bersuhu ruang ke area luka sekitar 20 menit.','Lepas cincin atau gelang sebelum area itu membengkak.','Tutup longgar dengan kain bersih. Jangan oleskan pasta gigi, mentega, atau es.'],'Segera ke fasilitas kesehatan jika luka luas, melepuh besar, atau mengenai wajah, tangan, atau area kelamin.'],['🆘','Tersedak (dewasa, masih sadar)',['Minta bantuan dan hubungi 112 atau 119.','Beri 5 tepukan keras di punggung, di antara tulang belikat.','Lanjutkan 5 hentakan perut (manuver Heimlich) dari belakang, ulangi bergantian.'],'Jika orang itu pingsan atau berhenti bernapas, segera minta ambulans dan mulai CPR bila kamu terlatih.']];
+$('#aid').innerHTML=A.map(a=>`<details><summary><span>${a[0]}</span>${a[1]}</summary><ol>${a[2].map(s=>`<li>${s}</li>`).join('')}</ol><p class='w'><b>Perhatian:</b> ${a[3]}</p></details>`).join('');
+// Checklist
+const C=['Ukur tekanan darah','Cek gula darah dan kolesterol (sesuai anjuran dokter)','Periksa gigi ke dokter gigi (dianjurkan tiap 6 bulan)','Periksa mata','Lengkapi imunisasi atau vaksin sesuai jadwal','Timbang berat badan dan ukur lingkar perut','Olahraga rutin minggu ini'];
+$('#checks').innerHTML=C.map(c=>`<label class='chk'><input type='checkbox'><span>${c}</span></label>`).join('');
+$('#checks').onchange=()=>{const n=document.querySelectorAll('#checks input:checked').length,p=Math.round(n/C.length*100);$('#ring').style.setProperty('--p',p);$('#rp').textContent=p+'%'};
+ask();
+</script>
+</body>
+</html>
